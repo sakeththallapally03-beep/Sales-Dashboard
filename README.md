@@ -50,10 +50,9 @@ Add the features that are actually present in your dashboard:
 The project involves preparing and cleaning the dataset before creating visualizations.
 
   Dashboard Preview
-
-
-
-![Sales Dashboard Preview]()
+  <img width="1182" height="912" alt="image" src="https://github.com/user-attachments/assets/a39b8d8e-95d1-4e5d-847d-67ce6b9b6e1f" />
+  <img width="1182" height="741" alt="Screenshot 2026-12-16 212944" src="https://github.com/user-attachments/assets/b7f7faa4-533e-46b8-910f-d8d8df696e25" />
+  <img width="1182" height="666" alt="Screenshot 2026-12-16 213103" src="https://github.com/user-attachments/assets/c3a26646-dbb0-42b4-a476-3b19c8d52117" />
 
  Project Objectives
 
