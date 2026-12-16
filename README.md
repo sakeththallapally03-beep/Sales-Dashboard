@@ -19,6 +19,7 @@ This project demonstrates practical knowledge of data cleaning, SQL, DAX, and bu
 
  Project Structure
 
+
 ```text
 Sales-Dashboard-2026/
 │
@@ -79,4 +80,4 @@ Aspiring AI Data Analyst | Interested in Power BI, SQL, and  Data Analytics.
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+ If you find this project useful, feel free to explore the repository!
